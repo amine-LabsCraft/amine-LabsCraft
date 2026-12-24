@@ -94,7 +94,7 @@
 <!-- chiffres : début -->
 
 <p>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-1.svg" width="136" alt="325 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-1.svg" width="136" alt="326 contributions"></a>
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-2.svg" width="136" alt="47 jours actifs"></a>
   <a href="https://github.com/amine-LabsCraft?tab=repositories"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-3.svg" width="136" alt="30 dépôts publics"></a>
   <a href="https://amine-aitali-5752.netlify.app/#projets"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-4.svg" width="136" alt="33 projets"></a>
@@ -120,7 +120,7 @@
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-09.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-9.svg" width="136" alt="septembre 2026 : 6 contributions"></a>
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-10.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-10.svg" width="136" alt="octobre 2026 : 42 contributions"></a>
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-11.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-11.svg" width="136" alt="novembre 2026 : 25 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="136" alt="décembre 2026 : 103 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="136" alt="décembre 2026 : 104 contributions"></a>
 </p>
 
 <!-- mois : fin -->
