@@ -186,7 +186,7 @@ function career(narrow) {
 <rect class="span" x="${r1(x)}" y="${by}" width="${r1(width)}" height="14" rx="7" fill="var(--${color})" style="animation-delay:${r1((PATH.length - 1 - i) * 0.35)}s"/>${narrow ? "" : text(x + width > x1 - 60 ? x1 : r1(x), by + 32, 14, dates, "date", x + width > x1 - 60 ? 'text-anchor="end"' : "")}`;
     }).join("");
     return svg(w, height, `Parcours : ${PATH.map((p) => `${p[0]}, ${p[1]}, ${p[2]}`).join(" ; ")}.`,
-        `.date{paint-order:stroke;stroke:var(--bg);stroke-width:6px;stroke-linejoin:round}.span{transform-box:fill-box;transform-origin:0 50%;animation:span 1s cubic-bezier(.3,.7,.2,1) backwards}@keyframes span{from{transform:scaleX(0)}}`, grid + body);
+        `.span{transform-box:fill-box;transform-origin:0 50%;animation:span 1s cubic-bezier(.3,.7,.2,1) backwards}@keyframes span{from{transform:scaleX(0)}}`, grid + body);
 }
 
 /* ---------- Chiffres : six tuiles, douze îles, une barre par technologie ---------- */
@@ -245,7 +245,7 @@ function island(month, max, i) {
 // Une ligne à déplier : un nom, un point animé par projet, un total.
 function row(name, count, narrow, big = false) {
     const w = narrow ? 340 : 780, h = big ? 62 : 42, y = h / 2, gap = narrow ? 10 : big ? 20 : 26;
-    const x = big ? (narrow ? 138 : 250) : narrow ? 104 : 140, total = `${count} projet${count > 1 ? "s" : ""}`;
+    const x = big ? (narrow ? 138 : 250) : narrow ? 110 : 140, total = `${count} projet${count > 1 ? "s" : ""}`;
     const width = (count - 1) * gap + (narrow ? 12 : 26);
     const dots = Array.from({ length: count }, (_, k) =>
         dot(x + (narrow ? 5 : 8) + k * gap, y, narrow ? 3 : 4.6, "o wave", `animation-delay:${r1(k * 0.13)}s`)).join("");

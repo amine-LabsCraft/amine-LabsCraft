@@ -94,10 +94,10 @@
 <!-- chiffres : début -->
 
 <p>
-  <a href="https://github.com/amine-LabsCraft"><img src="assets/tile-1.svg" width="136" alt="310 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft"><img src="assets/tile-1.svg" width="136" alt="314 contributions"></a>
   <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31"><img src="assets/tile-2.svg" width="136" alt="47 jours actifs"></a>
   <a href="https://github.com/amine-LabsCraft?tab=repositories"><img src="assets/tile-3.svg" width="136" alt="30 dépôts publics"></a>
-  <a href="https://amine-aitali-5752.netlify.app/#projets"><img src="assets/tile-4.svg" width="136" alt="32 projets"></a>
+  <a href="https://amine-aitali-5752.netlify.app/#projets"><img src="assets/tile-4.svg" width="136" alt="33 projets"></a>
   <a href="https://amine-aitali-5752.netlify.app/#certifications"><img src="assets/tile-5.svg" width="136" alt="44 certifications"></a>
   <a href="https://amine-aitali-5752.netlify.app/#parcours"><img src="assets/tile-6.svg" width="136" alt="2 stages"></a>
 </p>
@@ -120,7 +120,7 @@
   <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-09-01&amp;to=2026-09-30"><img src="assets/month-9.svg" width="136" alt="septembre 2026 : 6 contributions"></a>
   <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-10-01&amp;to=2026-10-31"><img src="assets/month-10.svg" width="136" alt="octobre 2026 : 42 contributions"></a>
   <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-11-01&amp;to=2026-11-30"><img src="assets/month-11.svg" width="136" alt="novembre 2026 : 25 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31"><img src="assets/month-12.svg" width="136" alt="décembre 2026 : 88 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31"><img src="assets/month-12.svg" width="136" alt="décembre 2026 : 92 contributions"></a>
 </p>
 
 <!-- mois : fin -->
@@ -135,6 +135,7 @@
 
 - [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent
 - [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
+- [LotGuard](https://github.com/amine-LabsCraft/lotguard) : Un contrat YAML décide si un lot de commandes peut entrer dans l’entrepôt de données
 - [CryptoPulse ETL](https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL) : Le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI
 - [TelecomGuard](https://github.com/amine-LabsCraft/telecom-fraud-detection) : Détecte la fraude sur les appels, les SMS et le mobile money, sur données synthétiques
 - [BrainScan AI](https://github.com/amine-LabsCraft/CNN_DETECTION_BRAIN_TUMOR_MRI) : Classe des IRM cérébrales et montre où le modèle regarde : 98,96 % sur 1 054 images
@@ -150,7 +151,6 @@
 - [MediSchool](https://github.com/amine-LabsCraft/Medischool) : L’infirmerie scolaire numérisée : dossiers, consultations, vaccins et ordonnances
 - [MediSchool Desktop](https://github.com/amine-LabsCraft/Medischool_app) : Aide les étudiants en médecine à organiser leurs cours, leurs quiz et leurs ressources
 - [Botola Pro](https://github.com/amine-LabsCraft/web_botola) : Gère le championnat marocain : équipes, transferts, matchs simulés et classement
-- [LotGuard](https://github.com/amine-LabsCraft/lotguard) : Un contrat YAML décide si un lot de commandes peut entrer dans l’entrepôt de données
 
 </details>
 
