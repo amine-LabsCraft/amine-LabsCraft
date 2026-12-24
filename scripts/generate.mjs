@@ -2,7 +2,7 @@
 // Dans le README, tout ce qui est hors des repères « début / fin » se modifie à la main.
 //   GITHUB_TOKEN=... node scripts/generate.mjs
 // Sources : API GitHub (contributions, dépôts) et données du portfolio (projets, certifications).
-import { mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, rmSync, unlinkSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
@@ -218,7 +218,7 @@ function months(days) {
             counts: new Map(inside.map((d) => [d.date.getUTCDate(), d.count])),
             total: inside.reduce((n, d) => n + d.count, 0),
             from: iso(first), to: iso(last),
-            url: `${ACTIVITY}#${LONG[first.getUTCMonth()]}-${first.getUTCFullYear()}`
+            url: `https://github.com/${LOGIN}/${LOGIN}/blob/main/activite/${iso(first).slice(0, 7)}.md`
         };
     });
 }
@@ -235,19 +235,33 @@ async function addRepositories(year) {
     });
 }
 
-function activityPage(year) {
-    const capital = (t) => t[0].toUpperCase() + t.slice(1);
-    const sections = year.map((m, i) => ({ m, i })).reverse().map(({ m, i }) => {
-        const best = [...m.counts].reduce((a, b) => (b[1] > a[1] ? b : a), [0, 0]);
-        const active = [...m.counts.values()].filter(Boolean).length;
-        const facts = m.total
-            ? `**${m.total} contributions** sur ${active} jour${active > 1 ? "s" : ""}. Meilleur jour : le ${best[0]}, avec ${best[1]}.`
-            : "Aucune contribution publique ce mois-ci.";
-        const table = m.repositories.length
-            ? `\n\n| Dépôt | Commits |\n|---|---:|\n${m.repositories.map((r) => `| [${r.name}](${r.url}) | ${r.count} |`).join("\n")}` : "";
-        return `## ${capital(m.name)} ${m.year}\n\n<p>${image(`month-${i + 1}`, `${m.name} ${m.year}`, 220)}</p>\n\n${facts}${table}\n\n[Retour au profil](https://github.com/${LOGIN})`;
+const NOTICE = "<!-- Page générée par scripts/generate.mjs : ne pas la modifier à la main. -->";
+const BACK = `[Retour au profil](https://github.com/${LOGIN})`;
+const monthTitle = (m) => `${m.name[0].toUpperCase()}${m.name.slice(1)} ${m.year}`;
+
+function monthDetails(m, i) {
+    const best = [...m.counts].reduce((a, b) => (b[1] > a[1] ? b : a), [0, 0]);
+    const active = [...m.counts.values()].filter(Boolean).length;
+    const facts = m.total
+        ? `**${m.total} contributions** sur ${active} jour${active > 1 ? "s" : ""}. Meilleur jour : le ${best[0]}, avec ${best[1]}.`
+        : "Aucune contribution publique ce mois-ci.";
+    const table = m.repositories.length
+        ? `\n\n| Dépôt | Commits |\n|---|---:|\n${m.repositories.map((r) => `| [${r.name}](${r.url}) | ${r.count} |`).join("\n")}` : "";
+    return `<p>${image(`month-${i + 1}`, `${m.name} ${m.year}`, 220)}</p>\n\n${facts}${table}`;
+}
+
+const activityPage = (year) => `# Activité mois par mois\n\n${NOTICE}\n\n${BACK}\n\n${
+    year.map((m, i) => `## [${monthTitle(m)}](${m.url})\n\n${monthDetails(m, i)}`).reverse().join("\n\n")}\n`;
+
+// Une page par mois : GitHub ne descend pas toujours jusqu'au titre visé par une ancre.
+function writeMonthPages(year) {
+    const folder = join(HERE, "..", "activite");
+    rmSync(folder, { recursive: true, force: true });
+    mkdirSync(folder);
+    year.forEach((m, i) => {
+        const links = [BACK, ...[year[i - 1], year[i + 1]].filter(Boolean).map((n) => `[${monthTitle(n)}](${n.url})`), `[Tous les mois](${ACTIVITY})`];
+        writeFileSync(join(folder, m.url.split("/").pop()), `# ${monthTitle(m)}\n\n${NOTICE}\n\n${monthDetails(m, i)}\n\n${links.join(" | ")}\n`);
     });
-    return `# Activité mois par mois\n\n<!-- Page générée par scripts/generate.mjs : ne pas la modifier à la main. -->\n\n${sections.join("\n\n")}\n`;
 }
 
 // Une île : un mois vu de biais, une tour par jour actif. Toutes les îles ont la même échelle.
@@ -377,5 +391,6 @@ for (const old of readdirSync(OUT)) if (old.endsWith(".svg") && !(old.slice(0, -
 for (const [name, content] of Object.entries(files)) writeFileSync(join(OUT, `${name}.svg`), content);
 writeFileSync(README, readme);
 writeFileSync(join(HERE, "..", "ACTIVITE.md"), activityPage(year));
+writeMonthPages(year);
 console.log(`${Object.keys(files).length} images. ${gh.total} contributions, ${gh.repos} dépôts, ${pf.projects} projets, ${pf.certificates} certifications.`);
 console.log(pf.tech.map((t) => `${t.name} ${t.projects.length}`).join(", "));

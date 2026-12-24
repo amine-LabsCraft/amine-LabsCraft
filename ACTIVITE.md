@@ -2,7 +2,9 @@
 
 <!-- Page générée par scripts/generate.mjs : ne pas la modifier à la main. -->
 
-## Décembre 2026
+[Retour au profil](https://github.com/amine-LabsCraft)
+
+## [Décembre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="220" alt="décembre 2026"></p>
 
@@ -20,9 +22,7 @@
 | [PERFUME_VMAX](https://github.com/amine-LabsCraft/PERFUME_VMAX) | 2 |
 | [PingPong-GPT-CLAUDE](https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE) | 2 |
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Novembre 2026
+## [Novembre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-11.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-11.svg" width="220" alt="novembre 2026"></p>
 
@@ -35,9 +35,7 @@
 | [Microsoft_SSIS_Peplines](https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines) | 1 |
 | [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 1 |
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Octobre 2026
+## [Octobre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-10.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-10.svg" width="220" alt="octobre 2026"></p>
 
@@ -49,9 +47,7 @@
 | [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 12 |
 | [spotify-data-pipeline](https://github.com/amine-LabsCraft/spotify-data-pipeline) | 1 |
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Septembre 2026
+## [Septembre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-09.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-9.svg" width="220" alt="septembre 2026"></p>
 
@@ -64,9 +60,7 @@
 | [Application-mobile-de-restauration](https://github.com/amine-LabsCraft/Application-mobile-de-restauration) | 1 |
 | [Walmart_Data_Engineering](https://github.com/amine-LabsCraft/Walmart_Data_Engineering) | 1 |
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Août 2026
+## [Août 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-08.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-8.svg" width="220" alt="août 2026"></p>
 
@@ -90,9 +84,7 @@
 | [telecom-fraud-detection](https://github.com/amine-LabsCraft/telecom-fraud-detection) | 1 |
 | [Walmart_Data_Engineering](https://github.com/amine-LabsCraft/Walmart_Data_Engineering) | 1 |
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Juillet 2026
+## [Juillet 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-07.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-7.svg" width="220" alt="juillet 2026"></p>
 
@@ -106,9 +98,7 @@
 | [health_analysis](https://github.com/amine-LabsCraft/health_analysis) | 1 |
 | [Uber_data_Engineering-Streaming](https://github.com/amine-LabsCraft/Uber_data_Engineering-Streaming) | 1 |
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Juin 2026
+## [Juin 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-06.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-6.svg" width="220" alt="juin 2026"></p>
 
@@ -122,17 +112,13 @@
 | [olist-ecommerce-data-audit](https://github.com/amine-LabsCraft/olist-ecommerce-data-audit) | 1 |
 | [PERFUME_VMAX](https://github.com/amine-LabsCraft/PERFUME_VMAX) | 1 |
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Mai 2026
+## [Mai 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-05.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-5.svg" width="220" alt="mai 2026"></p>
 
 Aucune contribution publique ce mois-ci.
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Avril 2026
+## [Avril 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-04.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-4.svg" width="220" alt="avril 2026"></p>
 
@@ -143,9 +129,7 @@ Aucune contribution publique ce mois-ci.
 | [ai-trader](https://github.com/amine-LabsCraft/ai-trader) | 3 |
 | [insightlens](https://github.com/amine-LabsCraft/insightlens) | 2 |
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Mars 2026
+## [Mars 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-03.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-3.svg" width="220" alt="mars 2026"></p>
 
@@ -160,20 +144,14 @@ Aucune contribution publique ce mois-ci.
 | [MCP-RAG-Server](https://github.com/amine-LabsCraft/MCP-RAG-Server) | 2 |
 | [telecom-fraud-detection](https://github.com/amine-LabsCraft/telecom-fraud-detection) | 1 |
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Février 2026
+## [Février 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-02.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-2.svg" width="220" alt="février 2026"></p>
 
 Aucune contribution publique ce mois-ci.
 
-[Retour au profil](https://github.com/amine-LabsCraft)
-
-## Janvier 2026
+## [Janvier 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-01.md)
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-1.svg" width="220" alt="janvier 2026"></p>
 
 Aucune contribution publique ce mois-ci.
-
-[Retour au profil](https://github.com/amine-LabsCraft)
