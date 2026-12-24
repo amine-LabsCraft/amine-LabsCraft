@@ -21,9 +21,20 @@ const OUT = join(HERE, "..", "assets");
 /* ---------- Données ---------- */
 
 async function get(url, options) {
-    const res = await fetch(url, { signal: AbortSignal.timeout(20000), ...options });
-    if (!res.ok) throw new Error(`${url} : HTTP ${res.status}`);
-    return res;
+    // GitHub répond parfois 5xx pendant quelques secondes : quatre essais, espacés de 2, 4 puis 8 s.
+    for (let attempt = 1; ; attempt++) {
+        let problem, retry = true;
+        try {
+            const res = await fetch(url, { ...options, signal: AbortSignal.timeout(20000) });
+            if (res.ok) return res;
+            problem = `HTTP ${res.status}`;
+            retry = res.status >= 500 || res.status === 429;
+        } catch (error) {
+            problem = error.message;
+        }
+        if (!retry || attempt === 4) throw new Error(`${url} : ${problem}`);
+        await new Promise((done) => setTimeout(done, 1000 * 2 ** attempt));
+    }
 }
 
 async function graphql(query, variables) {
