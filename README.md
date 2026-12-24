@@ -11,40 +11,76 @@
 
 Élève-ingénieur à l’ENSA Khouribga, je conçois des pipelines de données, des plateformes cloud et des applications d’IA générative.
 
-## Projets phares
+## Projets
+
+<!-- projets : début -->
 
 <p>
   <a href="https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline"><img src="assets/card-sunops.svg" width="420" alt="SunOps : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent. Spark, dbt, Airflow, Terraform, AWS."></a>
-  <a href="https://github.com/amine-LabsCraft/telecom-fraud-detection"><img src="assets/card-telecom.svg" width="420" alt="TelecomGuard : détecte la fraude sur les appels, les SMS et le mobile money, sur données synthétiques. PyTorch, GraphSAGE, Kafka, FastAPI."></a>
-  <a href="https://github.com/amine-LabsCraft/Walmart_streaming_Flow"><img src="assets/card-walmart.svg" width="420" alt="Walmart Streaming Flow : des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests. PostgreSQL, Databricks, dbt, Power BI."></a>
-  <a href="https://github.com/amine-LabsCraft/AI-Data-Agent"><img src="assets/card-agent.svg" width="420" alt="AI Data Agent : une question en français part vers l’agent SQL ou ETL, sans écriture SQL autorisée. LangGraph, LangChain, PostgreSQL."></a>
-  <a href="https://github.com/amine-LabsCraft/CNN_DETECTION_BRAIN_TUMOR_MRI"><img src="assets/card-brain.svg" width="420" alt="BrainScan AI : classe des IRM cérébrales et montre où le modèle regarde, 98,96 % sur 1 054 images de test. PyTorch, Grad-CAM, FastAPI, Docker."></a>
-  <a href="https://github.com/amine-LabsCraft/Gestion_Stage_JEE_"><img src="assets/card-stage.svg" width="420" alt="StageENSA : suit chaque stage de l’école, avec un assistant qui répond à partir du règlement. Java, Spring Boot, React, MySQL."></a>
+  <a href="https://github.com/amine-LabsCraft/telecom-fraud-detection"><img src="assets/card-telecom.svg" width="420" alt="TelecomGuard : Détecte la fraude sur les appels, les SMS et le mobile money, sur données synthétiques. PyTorch, GraphSAGE, Kafka, FastAPI."></a>
+  <a href="https://github.com/amine-LabsCraft/Walmart_streaming_Flow"><img src="assets/card-walmart.svg" width="420" alt="Walmart Streaming Flow : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests. PostgreSQL, Databricks, dbt, Power BI."></a>
+  <a href="https://github.com/amine-LabsCraft/AI-Data-Agent"><img src="assets/card-agent.svg" width="420" alt="AI Data Agent : Une question en français part vers l’agent SQL ou ETL, sans écriture SQL autorisée. LangGraph, LangChain, PostgreSQL."></a>
+  <a href="https://github.com/amine-LabsCraft/CNN_DETECTION_BRAIN_TUMOR_MRI"><img src="assets/card-brain.svg" width="420" alt="BrainScan AI : Classe des IRM cérébrales et montre où le modèle regarde : 98,96 % sur 1 054 images. PyTorch, Grad-CAM, FastAPI, Docker."></a>
+  <a href="https://github.com/amine-LabsCraft/Gestion_Stage_JEE_"><img src="assets/card-stage.svg" width="420" alt="StageENSA : Suit chaque stage de l’école, avec un assistant qui répond à partir du règlement. Java, Spring Boot, React, MySQL."></a>
 </p>
 
+**Cliquez sur une ligne pour voir les autres projets.**
+
 <details>
-<summary><b>Autres projets data et cloud</b></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/group-data-mobile.svg"><img src="assets/group-data.svg" width="94%" align="middle" alt="Data et cloud : 12 projets"></picture></summary>
 <br>
 
-- [Spotify Data Pipeline](https://github.com/amine-LabsCraft/spotify-data-pipeline) : ingestion incrémentale avec Azure Data Factory, puis historisation dans Databricks.
-- [Uber Real-Time](https://github.com/amine-LabsCraft/Uber_data_Engineering-Streaming) : des courses simulées, envoyées dans Azure Event Hubs et traitées par PySpark.
-- [Kafka vers HDFS](https://github.com/amine-LabsCraft/realtime-kafka-hdfs-pipeline) : 100 000 événements e-commerce sur neuf conteneurs, déployés sur AWS EC2.
-- [CryptoPulse ETL](https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL) : le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI.
-- [LotGuard](https://github.com/amine-LabsCraft/lotguard) : un contrat YAML décide si un lot CSV peut entrer dans l’entrepôt.
-- [SQL Server BI](https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines) : sept packages SSIS, un entrepôt et un cube OLAP.
+<p>
+  <a href="https://github.com/amine-LabsCraft/spotify-data-pipeline"><img src="assets/card-spotify.svg" width="420" alt="Spotify Data Pipeline : Des données d’écoute chargées en incrémental, nettoyées puis historisées dans Databricks. Azure Data Factory, Databricks, PySpark."></a>
+  <a href="https://github.com/amine-LabsCraft/Uber_data_Engineering-Streaming"><img src="assets/card-uber.svg" width="420" alt="Uber Real-Time : Chaque réservation crée une course simulée, traitée en continu par PySpark. Azure Event Hubs, PySpark, FastAPI."></a>
+  <a href="https://github.com/amine-LabsCraft/realtime-kafka-hdfs-pipeline"><img src="assets/card-kafka.svg" width="420" alt="Kafka vers HDFS : 100 000 événements écrits dans HDFS, sur neuf conteneurs déployés sur AWS. Kafka, Hadoop HDFS, Docker, AWS EC2."></a>
+  <a href="https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL"><img src="assets/card-crypto.svg" width="420" alt="CryptoPulse ETL : Le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI. WebSocket, MySQL, MongoDB, Power BI."></a>
+  <a href="https://github.com/amine-LabsCraft/Walmart_Data_Engineering"><img src="assets/card-medallion.svg" width="420" alt="Walmart Lakehouse : Les changements de PostgreSQL passent par Bronze, Silver et Gold, testés par dbt. Databricks, Delta Lake, dbt, Airflow."></a>
+  <a href="https://github.com/amine-LabsCraft/lotguard"><img src="assets/card-lotguard.svg" width="420" alt="LotGuard : Un contrat YAML décide si un lot de commandes peut entrer dans l’entrepôt de données. Python, JSON Schema, pytest."></a>
+  <a href="https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines"><img src="assets/card-ssis.svg" width="420" alt="SQL Server BI : Sept packages SSIS alimentent un entrepôt, puis un cube OLAP interrogé en MDX. SSIS, SSAS, SQL Server, T-SQL."></a>
+  <a href="https://github.com/amine-LabsCraft/olist-ecommerce-data-audit"><img src="assets/card-olist.svg" width="420" alt="Olist E-commerce Audit : Audit de 99 441 commandes brésiliennes pour améliorer la satisfaction des clients. Python, pandas, Matplotlib, Seaborn."></a>
+  <a href="https://amine-aitali-5752.netlify.app/project.html?id=lakebase"><img src="assets/card-lakebase.svg" width="420" alt="Databricks Lakebase : Une base PostgreSQL pour les applications, dont le Lakehouse lit directement les données. Databricks, PostgreSQL, Unity Catalog."></a>
+  <a href="https://amine-aitali-5752.netlify.app/project.html?id=terraform-azure"><img src="assets/card-terraform.svg" width="420" alt="AWS vers Azure en Terraform : Une architecture réseau AWS reconstruite sur Azure, entièrement décrite en code. Terraform, Azure, VNet, NAT Gateway."></a>
+  <a href="https://amine-aitali-5752.netlify.app/project.html?id=synapse-lakehouse"><img src="assets/card-synapse.svg" width="420" alt="Lakehouse Azure Synapse : Les fichiers sont lus sur place, convertis en Parquet, puis chargés dans un pool dédié. Azure Synapse, Parquet, T-SQL."></a>
+  <a href="https://amine-aitali-5752.netlify.app/project.html?id=adf-pipeline"><img src="assets/card-adf.svg" width="420" alt="Pipeline Azure Data Factory : Un pipeline piloté par les métadonnées, qui parcourt et transforme les fichiers du lac. Azure Data Factory, ADLS Gen2."></a>
+</p>
 
 </details>
 
 <details>
-<summary><b>Autres projets IA</b></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/group-ai-mobile.svg"><img src="assets/group-ai.svg" width="94%" align="middle" alt="Intelligence artificielle : 9 projets"></picture></summary>
 <br>
 
-- [MCP RAG Server](https://github.com/amine-LabsCraft/MCP-RAG-Server) : Claude Desktop interroge une base SQLite et des documents, sans cloud.
-- [Agentic RAG](https://github.com/amine-LabsCraft/agentic-rag) : une application web pour discuter avec ses documents.
-- [InsightLens](https://github.com/amine-LabsCraft/insightlens) : l’analyse de fichiers par une IA locale, avec Ollama.
-- [Ping-pong Claude et ChatGPT](https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE) : une IA écrit les consignes et vérifie, l’autre code.
+<p>
+  <a href="https://github.com/amine-LabsCraft/MCP-RAG-Server"><img src="assets/card-mcp.svg" width="420" alt="MCP RAG Server : Claude Desktop interroge une base SQLite et des documents internes, sans cloud. MCP, FAISS, SQLite, Pydantic."></a>
+  <a href="https://github.com/amine-LabsCraft/agentic-rag"><img src="assets/card-rag.svg" width="420" alt="Agentic RAG : On importe ses documents, puis on discute avec un modèle qui y cherche le contexte. React, FastAPI, Supabase, pgvector."></a>
+  <a href="https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE"><img src="assets/card-pingpong.svg" width="420" alt="Ping-pong Claude et ChatGPT : Une IA écrit les consignes et vérifie, l’autre code, jusqu’à ce que le travail soit fini. Python, Claude Code, Codex CLI."></a>
+  <a href="https://amine-aitali-5752.netlify.app/project.html?id=powerbi-mcp"><img src="assets/card-powerbi.svg" width="420" alt="Power BI et Claude : Claude lit la structure des données, propose des KPI et écrit les mesures DAX. MCP, Power BI, DAX, Node.js."></a>
+  <a href="https://github.com/amine-LabsCraft/insightlens"><img src="assets/card-insight.svg" width="420" alt="InsightLens : Analyse ses fichiers avec une IA locale : les données ne quittent jamais le poste. JavaScript, Ollama, Llama 3.2."></a>
+  <a href="https://github.com/amine-LabsCraft/Streaming_Subtitle"><img src="assets/card-subtitle.svg" width="420" alt="Diffusion Subtitle : La parole captée dans le navigateur devient des sous-titres ou une traduction en direct. Next.js, React, TypeScript."></a>
+  <a href="https://github.com/amine-LabsCraft/customer-support-ai"><img src="assets/card-support.svg" width="420" alt="Customer Support RAG : Un chatbot qui cherche d’abord dans la FAQ avant de répondre au client. LangChain, FAISS, OpenAI."></a>
+  <a href="https://github.com/amine-LabsCraft/health_analysis"><img src="assets/card-health.svg" width="420" alt="Analyseur de bilan sanguin : Repère les valeurs anormales, puis propose un plan alimentaire de cuisine marocaine. LangChain, Groq, Llama 3.3, Streamlit."></a>
+  <a href="https://github.com/amine-LabsCraft/ai-trader"><img src="assets/card-trader.svg" width="420" alt="AI-Trader, exploration : Étude du projet open source de HKUDS, où des agents publient et débattent des signaux. Python, agents IA."></a>
+</p>
 
 </details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/group-software-mobile.svg"><img src="assets/group-software.svg" width="94%" align="middle" alt="Applications : 6 projets"></picture></summary>
+<br>
+
+<p>
+  <a href="https://github.com/amine-LabsCraft/PERFUME_VMAX"><img src="assets/card-perfume.svg" width="420" alt="VMAX Parfums : Une boutique de 22 parfums sans framework, avec compte Google et paiement Stripe. JavaScript, Node.js, SQLite, Stripe."></a>
+  <a href="https://github.com/amine-LabsCraft/web_botola"><img src="assets/card-botola.svg" width="420" alt="Botola Pro : Gère le championnat marocain : équipes, transferts, matchs simulés et classement. Python, Flask, SQLite."></a>
+  <a href="https://github.com/amine-LabsCraft/Application-mobile-de-restauration"><img src="assets/card-burger.svg" width="420" alt="Burger Queen : Une application de restauration rapide pour Android et iOS, du menu aux offres. Flutter, Dart, Material 3."></a>
+  <a href="https://github.com/amine-LabsCraft/ClearEtNet"><img src="assets/card-prelab.svg" width="420" alt="Data Preprocessing Lab : Trois outils web pour voir l’effet du nettoyage et de la normalisation sur ses données. JavaScript, HTML, CSS, Chart.js."></a>
+  <a href="https://github.com/amine-LabsCraft/Medischool"><img src="assets/card-school.svg" width="420" alt="MediSchool : L’infirmerie scolaire numérisée : dossiers, consultations, vaccins et ordonnances. Python, Flask, MySQL."></a>
+  <a href="https://github.com/amine-LabsCraft/Medischool_app"><img src="assets/card-desktop.svg" width="420" alt="MediSchool Desktop : Aide les étudiants en médecine à organiser leurs cours, leurs quiz et leurs ressources. Python, PyQt, SQLite."></a>
+</p>
+
+</details>
+
+<!-- projets : fin -->
 
 ## Parcours
 
@@ -55,14 +91,232 @@
 
 ## En chiffres
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
-  <img src="assets/activity.svg" width="100%" alt="Ville en 3D où chaque tour est un jour de contributions GitHub, avec le nombre de projets, de certifications et de dépôts publics.">
-</picture>
+<!-- chiffres : début -->
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/tech-mobile.svg">
-  <img src="assets/tech.svg" width="100%" alt="Nombre de projets par technologie. Python arrive en tête.">
-</picture>
+<p>
+  <a href="https://github.com/amine-LabsCraft"><img src="assets/tile-1.svg" width="136" alt="310 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31"><img src="assets/tile-2.svg" width="136" alt="47 jours actifs"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=repositories"><img src="assets/tile-3.svg" width="136" alt="30 dépôts publics"></a>
+  <a href="https://amine-aitali-5752.netlify.app/#projets"><img src="assets/tile-4.svg" width="136" alt="32 projets"></a>
+  <a href="https://amine-aitali-5752.netlify.app/#certifications"><img src="assets/tile-5.svg" width="136" alt="44 certifications"></a>
+  <a href="https://amine-aitali-5752.netlify.app/#parcours"><img src="assets/tile-6.svg" width="136" alt="2 stages"></a>
+</p>
 
-<sub>Ces images sont recalculées chaque jour par <a href="scripts/generate.mjs">un script de ce dépôt</a>.</sub>
+<!-- chiffres : fin -->
+
+**Une île par mois, une tour par jour actif.** Cliquez sur une île pour voir l’activité de ce mois.
+
+<!-- mois : début -->
+
+<p>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-01-01&amp;to=2026-01-31"><img src="assets/month-1.svg" width="136" alt="janvier 2026 : 0 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-02-01&amp;to=2026-02-28"><img src="assets/month-2.svg" width="136" alt="février 2026 : 0 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-03-01&amp;to=2026-03-31"><img src="assets/month-3.svg" width="136" alt="mars 2026 : 24 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-04-01&amp;to=2026-04-30"><img src="assets/month-4.svg" width="136" alt="avril 2026 : 7 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-05-01&amp;to=2026-05-31"><img src="assets/month-5.svg" width="136" alt="mai 2026 : 0 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-06-01&amp;to=2026-06-30"><img src="assets/month-6.svg" width="136" alt="juin 2026 : 18 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-07-01&amp;to=2026-07-31"><img src="assets/month-7.svg" width="136" alt="juillet 2026 : 29 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-08-01&amp;to=2026-08-31"><img src="assets/month-8.svg" width="136" alt="août 2026 : 68 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-09-01&amp;to=2026-09-30"><img src="assets/month-9.svg" width="136" alt="septembre 2026 : 6 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-10-01&amp;to=2026-10-31"><img src="assets/month-10.svg" width="136" alt="octobre 2026 : 42 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-11-01&amp;to=2026-11-30"><img src="assets/month-11.svg" width="136" alt="novembre 2026 : 25 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31"><img src="assets/month-12.svg" width="136" alt="décembre 2026 : 88 contributions"></a>
+</p>
+
+<!-- mois : fin -->
+
+**Une barre par technologie.** Cliquez dessus pour voir les projets qui l’utilisent.
+
+<!-- technologies : début -->
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-python-mobile.svg"><img src="assets/tech-python.svg" width="94%" align="middle" alt="Python : 18 projets"></picture></summary>
+<br>
+
+- [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent
+- [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
+- [CryptoPulse ETL](https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL) : Le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI
+- [TelecomGuard](https://github.com/amine-LabsCraft/telecom-fraud-detection) : Détecte la fraude sur les appels, les SMS et le mobile money, sur données synthétiques
+- [BrainScan AI](https://github.com/amine-LabsCraft/CNN_DETECTION_BRAIN_TUMOR_MRI) : Classe des IRM cérébrales et montre où le modèle regarde : 98,96 % sur 1 054 images
+- [AI Data Agent](https://github.com/amine-LabsCraft/AI-Data-Agent) : Une question en français part vers l’agent SQL ou ETL, sans écriture SQL autorisée
+- [MCP RAG Server](https://github.com/amine-LabsCraft/MCP-RAG-Server) : Claude Desktop interroge une base SQLite et des documents internes, sans cloud
+- [Ping-pong Claude et ChatGPT](https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE) : Une IA écrit les consignes et vérifie, l’autre code, jusqu’à ce que le travail soit fini
+- [Kafka vers HDFS](https://github.com/amine-LabsCraft/realtime-kafka-hdfs-pipeline) : 100 000 événements écrits dans HDFS, sur neuf conteneurs déployés sur AWS
+- [Uber Real-Time](https://github.com/amine-LabsCraft/Uber_data_Engineering-Streaming) : Chaque réservation crée une course simulée, traitée en continu par PySpark
+- [Olist E-commerce Audit](https://github.com/amine-LabsCraft/olist-ecommerce-data-audit) : Audit de 99 441 commandes brésiliennes pour améliorer la satisfaction des clients
+- [Customer Support RAG](https://github.com/amine-LabsCraft/customer-support-ai) : Un chatbot qui cherche d’abord dans la FAQ avant de répondre au client
+- [Analyseur de bilan sanguin](https://github.com/amine-LabsCraft/health_analysis) : Repère les valeurs anormales, puis propose un plan alimentaire de cuisine marocaine
+- [StageENSA](https://github.com/amine-LabsCraft/Gestion_Stage_JEE_) : Suit chaque stage de l’école, avec un assistant qui répond à partir du règlement
+- [MediSchool](https://github.com/amine-LabsCraft/Medischool) : L’infirmerie scolaire numérisée : dossiers, consultations, vaccins et ordonnances
+- [MediSchool Desktop](https://github.com/amine-LabsCraft/Medischool_app) : Aide les étudiants en médecine à organiser leurs cours, leurs quiz et leurs ressources
+- [Botola Pro](https://github.com/amine-LabsCraft/web_botola) : Gère le championnat marocain : équipes, transferts, matchs simulés et classement
+- [LotGuard](https://github.com/amine-LabsCraft/lotguard) : Un contrat YAML décide si un lot de commandes peut entrer dans l’entrepôt de données
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-docker-mobile.svg"><img src="assets/tech-docker.svg" width="94%" align="middle" alt="Docker : 6 projets"></picture></summary>
+<br>
+
+- [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent
+- [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
+- [TelecomGuard](https://github.com/amine-LabsCraft/telecom-fraud-detection) : Détecte la fraude sur les appels, les SMS et le mobile money, sur données synthétiques
+- [BrainScan AI](https://github.com/amine-LabsCraft/CNN_DETECTION_BRAIN_TUMOR_MRI) : Classe des IRM cérébrales et montre où le modèle regarde : 98,96 % sur 1 054 images
+- [Kafka vers HDFS](https://github.com/amine-LabsCraft/realtime-kafka-hdfs-pipeline) : 100 000 événements écrits dans HDFS, sur neuf conteneurs déployés sur AWS
+- [StageENSA](https://github.com/amine-LabsCraft/Gestion_Stage_JEE_) : Suit chaque stage de l’école, avec un assistant qui répond à partir du règlement
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-postgresql-mobile.svg"><img src="assets/tech-postgresql.svg" width="94%" align="middle" alt="PostgreSQL : 6 projets"></picture></summary>
+<br>
+
+- [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent
+- [Databricks Lakebase](https://amine-aitali-5752.netlify.app/project.html?id=lakebase) : Une base PostgreSQL pour les applications, dont le Lakehouse lit directement les données
+- [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
+- [AI Data Agent](https://github.com/amine-LabsCraft/AI-Data-Agent) : Une question en français part vers l’agent SQL ou ETL, sans écriture SQL autorisée
+- [Walmart Lakehouse](https://github.com/amine-LabsCraft/Walmart_Data_Engineering) : Les changements de PostgreSQL passent par Bronze, Silver et Gold, testés par dbt
+- [Agentic RAG](https://github.com/amine-LabsCraft/agentic-rag) : On importe ses documents, puis on discute avec un modèle qui y cherche le contexte
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-azure-mobile.svg"><img src="assets/tech-azure.svg" width="94%" align="middle" alt="Azure : 5 projets"></picture></summary>
+<br>
+
+- [Spotify Data Pipeline](https://github.com/amine-LabsCraft/spotify-data-pipeline) : Des données d’écoute chargées en incrémental, nettoyées puis historisées dans Databricks
+- [AWS vers Azure en Terraform](https://amine-aitali-5752.netlify.app/project.html?id=terraform-azure) : Une architecture réseau AWS reconstruite sur Azure, entièrement décrite en code
+- [Lakehouse Azure Synapse](https://amine-aitali-5752.netlify.app/project.html?id=synapse-lakehouse) : Les fichiers sont lus sur place, convertis en Parquet, puis chargés dans un pool dédié
+- [Pipeline Azure Data Factory](https://amine-aitali-5752.netlify.app/project.html?id=adf-pipeline) : Un pipeline piloté par les métadonnées, qui parcourt et transforme les fichiers du lac
+- [Uber Real-Time](https://github.com/amine-LabsCraft/Uber_data_Engineering-Streaming) : Chaque réservation crée une course simulée, traitée en continu par PySpark
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-spark-mobile.svg"><img src="assets/tech-spark.svg" width="94%" align="middle" alt="Spark : 5 projets"></picture></summary>
+<br>
+
+- [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent
+- [Spotify Data Pipeline](https://github.com/amine-LabsCraft/spotify-data-pipeline) : Des données d’écoute chargées en incrémental, nettoyées puis historisées dans Databricks
+- [Databricks Lakebase](https://amine-aitali-5752.netlify.app/project.html?id=lakebase) : Une base PostgreSQL pour les applications, dont le Lakehouse lit directement les données
+- [Uber Real-Time](https://github.com/amine-LabsCraft/Uber_data_Engineering-Streaming) : Chaque réservation crée une course simulée, traitée en continu par PySpark
+- [Walmart Lakehouse](https://github.com/amine-LabsCraft/Walmart_Data_Engineering) : Les changements de PostgreSQL passent par Bronze, Silver et Gold, testés par dbt
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-fastapi-mobile.svg"><img src="assets/tech-fastapi.svg" width="94%" align="middle" alt="FastAPI : 5 projets"></picture></summary>
+<br>
+
+- [CryptoPulse ETL](https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL) : Le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI
+- [TelecomGuard](https://github.com/amine-LabsCraft/telecom-fraud-detection) : Détecte la fraude sur les appels, les SMS et le mobile money, sur données synthétiques
+- [BrainScan AI](https://github.com/amine-LabsCraft/CNN_DETECTION_BRAIN_TUMOR_MRI) : Classe des IRM cérébrales et montre où le modèle regarde : 98,96 % sur 1 054 images
+- [Uber Real-Time](https://github.com/amine-LabsCraft/Uber_data_Engineering-Streaming) : Chaque réservation crée une course simulée, traitée en continu par PySpark
+- [Agentic RAG](https://github.com/amine-LabsCraft/agentic-rag) : On importe ses documents, puis on discute avec un modèle qui y cherche le contexte
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-databricks-mobile.svg"><img src="assets/tech-databricks.svg" width="94%" align="middle" alt="Databricks : 4 projets"></picture></summary>
+<br>
+
+- [Spotify Data Pipeline](https://github.com/amine-LabsCraft/spotify-data-pipeline) : Des données d’écoute chargées en incrémental, nettoyées puis historisées dans Databricks
+- [Databricks Lakebase](https://amine-aitali-5752.netlify.app/project.html?id=lakebase) : Une base PostgreSQL pour les applications, dont le Lakehouse lit directement les données
+- [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
+- [Walmart Lakehouse](https://github.com/amine-LabsCraft/Walmart_Data_Engineering) : Les changements de PostgreSQL passent par Bronze, Silver et Gold, testés par dbt
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-langchain-mobile.svg"><img src="assets/tech-langchain.svg" width="94%" align="middle" alt="LangChain : 3 projets"></picture></summary>
+<br>
+
+- [AI Data Agent](https://github.com/amine-LabsCraft/AI-Data-Agent) : Une question en français part vers l’agent SQL ou ETL, sans écriture SQL autorisée
+- [Customer Support RAG](https://github.com/amine-LabsCraft/customer-support-ai) : Un chatbot qui cherche d’abord dans la FAQ avant de répondre au client
+- [Analyseur de bilan sanguin](https://github.com/amine-LabsCraft/health_analysis) : Repère les valeurs anormales, puis propose un plan alimentaire de cuisine marocaine
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-aws-mobile.svg"><img src="assets/tech-aws.svg" width="94%" align="middle" alt="AWS : 3 projets"></picture></summary>
+<br>
+
+- [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent
+- [Databricks Lakebase](https://amine-aitali-5752.netlify.app/project.html?id=lakebase) : Une base PostgreSQL pour les applications, dont le Lakehouse lit directement les données
+- [Kafka vers HDFS](https://github.com/amine-LabsCraft/realtime-kafka-hdfs-pipeline) : 100 000 événements écrits dans HDFS, sur neuf conteneurs déployés sur AWS
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-kafka-mobile.svg"><img src="assets/tech-kafka.svg" width="94%" align="middle" alt="Kafka : 3 projets"></picture></summary>
+<br>
+
+- [TelecomGuard](https://github.com/amine-LabsCraft/telecom-fraud-detection) : Détecte la fraude sur les appels, les SMS et le mobile money, sur données synthétiques
+- [Kafka vers HDFS](https://github.com/amine-LabsCraft/realtime-kafka-hdfs-pipeline) : 100 000 événements écrits dans HDFS, sur neuf conteneurs déployés sur AWS
+- [Uber Real-Time](https://github.com/amine-LabsCraft/Uber_data_Engineering-Streaming) : Chaque réservation crée une course simulée, traitée en continu par PySpark
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-dbt-mobile.svg"><img src="assets/tech-dbt.svg" width="94%" align="middle" alt="dbt : 3 projets"></picture></summary>
+<br>
+
+- [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent
+- [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
+- [Walmart Lakehouse](https://github.com/amine-LabsCraft/Walmart_Data_Engineering) : Les changements de PostgreSQL passent par Bronze, Silver et Gold, testés par dbt
+
+</details>
+
+<details>
+<summary><picture><source media="(max-width: 600px)" srcset="assets/tech-power-bi-mobile.svg"><img src="assets/tech-power-bi.svg" width="94%" align="middle" alt="Power BI : 3 projets"></picture></summary>
+<br>
+
+- [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
+- [CryptoPulse ETL](https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL) : Le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI
+- [Power BI et Claude](https://amine-aitali-5752.netlify.app/project.html?id=powerbi-mcp) : Claude lit la structure des données, propose des KPI et écrit les mesures DAX
+
+</details>
+
+<!-- technologies : fin -->
+
+## Posez une question
+
+<details>
+<summary><picture><img src="assets/question-1.svg" width="286" align="middle" alt="Que savez-vous construire ?"></picture></summary>
+
+> Des pipelines de données, en batch ou en temps réel, comme [Spotify Data Pipeline](https://github.com/amine-LabsCraft/spotify-data-pipeline).
+>
+> Des plateformes cloud testées avant chaque déploiement, comme [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline).
+>
+> Des applications d’IA avec agents, RAG et MCP, comme [AI Data Agent](https://github.com/amine-LabsCraft/AI-Data-Agent).
+
+</details>
+
+<details>
+<summary><picture><img src="assets/question-2.svg" width="286" align="middle" alt="Un exemple en temps réel ?"></picture></summary>
+
+> [TelecomGuard](https://github.com/amine-LabsCraft/telecom-fraud-detection) note chaque appel, SMS ou paiement mobile à partir des dernières 24 heures du compte, puis répond `NORMAL`, `SUSPICIOUS` ou `FRAUD`.
+>
+> [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) copie chaque heure les nouvelles ventes et les contrôle avec 151 tests.
+
+</details>
+
+<details>
+<summary><picture><img src="assets/question-3.svg" width="286" align="middle" alt="Et en entreprise ?"></picture></summary>
+
+> Chez **N+ONE Data Center**, de juillet à septembre 2026 : conception d’une plateforme de modèles de langage sur 24 GPU partagés, avec Kubernetes et vLLM.
+>
+> Chez **OCP**, de juin à août 2025 : pipelines de données sur Azure, avec Data Factory, Databricks et dbt.
+
+</details>
+
+<details>
+<summary><picture><img src="assets/question-4.svg" width="286" align="middle" alt="Comment vous contacter ?"></picture></summary>
+
+> Par e-mail à [amineaitalioff.pro@gmail.com](mailto:amineaitalioff.pro@gmail.com) ou sur [LinkedIn](https://www.linkedin.com/in/amine-data-engineer/).
+>
+> Pour un stage, un poste, une collaboration ou une simple question technique.
+
+</details>
+
+<sub>Les chiffres sont recalculés chaque jour par <a href="scripts/generate.mjs">un script de ce dépôt</a>.</sub>
