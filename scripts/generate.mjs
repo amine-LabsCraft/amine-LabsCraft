@@ -13,6 +13,7 @@ const LOGIN = "amine-LabsCraft";
 const PORTFOLIO = `https://raw.githubusercontent.com/${LOGIN}/Mon-Portfolio/main/data`;
 // Adresse directe : passer par « assets/… » ajoute une redirection par image, bien plus lente.
 const IMAGES = `https://raw.githubusercontent.com/${LOGIN}/${LOGIN}/main/assets`;
+const ACTIVITY = `https://github.com/${LOGIN}/${LOGIN}/blob/main/ACTIVITE.md`;
 const SITE = "https://amine-aitali-5752.netlify.app/";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = join(HERE, "..", "assets");
@@ -25,9 +26,20 @@ async function get(url, options) {
     return res;
 }
 
-async function github() {
+async function graphql(query, variables) {
     const token = process.env.GITHUB_TOKEN;
     if (!token) throw new Error("GITHUB_TOKEN manquant");
+    const res = await get("https://api.github.com/graphql", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+        body: JSON.stringify({ query, variables })
+    });
+    const { data, errors } = await res.json();
+    if (errors) throw new Error(errors.map((e) => e.message).join(" ; "));
+    return data;
+}
+
+async function github() {
     // Le graphique de GitHub commence un dimanche, un peu plus d'un an en arrière. L'API limite
     // chaque requête à un an : deux périodes sont lues, puis fusionnées par date.
     const now = new Date();
@@ -40,13 +52,7 @@ async function github() {
         first:contributionsCollection(from:$a,to:$b){${calendar}}
         second:contributionsCollection(from:$b,to:$c){${calendar}}
         repositories(ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false){totalCount}}}`;
-    const res = await get("https://api.github.com/graphql", {
-        method: "POST",
-        headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-        body: JSON.stringify({ query, variables: { login: LOGIN, a: start, b: middle, c: now } })
-    });
-    const { data, errors } = await res.json();
-    if (errors) throw new Error(errors.map((e) => e.message).join(" ; "));
+    const data = await graphql(query, { login: LOGIN, a: start, b: middle, c: now });
     const byDate = new Map();
     for (const part of [data.user.first, data.user.second])
         for (const week of part.contributionCalendar.weeks)
@@ -211,9 +217,37 @@ function months(days) {
             first, size: last.getUTCDate(), name: LONG[first.getUTCMonth()], year: first.getUTCFullYear(),
             counts: new Map(inside.map((d) => [d.date.getUTCDate(), d.count])),
             total: inside.reduce((n, d) => n + d.count, 0),
-            url: `https://github.com/${LOGIN}?tab=overview&from=${iso(first)}&to=${iso(last)}`
+            from: iso(first), to: iso(last),
+            url: `${ACTIVITY}#${LONG[first.getUTCMonth()]}-${first.getUTCFullYear()}`
         };
     });
+}
+
+// Les dépôts publics travaillés chaque mois, avec leur nombre de commits.
+async function addRepositories(year) {
+    const parts = year.map((m, i) => `m${i}:contributionsCollection(from:"${m.from}T00:00:00Z",to:"${m.to}T23:59:59Z"){
+        commitContributionsByRepository(maxRepositories:50){repository{name url isPrivate} contributions{totalCount}}}`);
+    const { user } = await graphql(`query($login:String!){user(login:$login){${parts.join("")}}}`, { login: LOGIN });
+    year.forEach((m, i) => {
+        m.repositories = user[`m${i}`].commitContributionsByRepository.filter((r) => !r.repository.isPrivate)
+            .map((r) => ({ name: r.repository.name, url: r.repository.url, count: r.contributions.totalCount }))
+            .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+    });
+}
+
+function activityPage(year) {
+    const capital = (t) => t[0].toUpperCase() + t.slice(1);
+    const sections = year.map((m, i) => ({ m, i })).reverse().map(({ m, i }) => {
+        const best = [...m.counts].reduce((a, b) => (b[1] > a[1] ? b : a), [0, 0]);
+        const active = [...m.counts.values()].filter(Boolean).length;
+        const facts = m.total
+            ? `**${m.total} contributions** sur ${active} jour${active > 1 ? "s" : ""}. Meilleur jour : le ${best[0]}, avec ${best[1]}.`
+            : "Aucune contribution publique ce mois-ci.";
+        const table = m.repositories.length
+            ? `\n\n| Dépôt | Commits |\n|---|---:|\n${m.repositories.map((r) => `| [${r.name}](${r.url}) | ${r.count} |`).join("\n")}` : "";
+        return `## ${capital(m.name)} ${m.year}\n\n<p>${image(`month-${i + 1}`, `${m.name} ${m.year}`, 220)}</p>\n\n${facts}${table}\n\n[Retour au profil](https://github.com/${LOGIN})`;
+    });
+    return `# Activité mois par mois\n\n<!-- Page générée par scripts/generate.mjs : ne pas la modifier à la main. -->\n\n${sections.join("\n\n")}\n`;
 }
 
 // Une île : un mois vu de biais, une tour par jour actif. Toutes les îles ont la même échelle.
@@ -285,7 +319,7 @@ const key = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 function blocks(gh, pf, year) {
     const active = gh.days.filter((d) => d.count).length;
     const tiles = [
-        [gh.total, "contributions", `https://github.com/${LOGIN}`], [active, "jours actifs", year.at(-1).url],
+        [gh.total, "contributions", ACTIVITY], [active, "jours actifs", ACTIVITY],
         [gh.repos, "dépôts publics", `https://github.com/${LOGIN}?tab=repositories`],
         [pf.projects, "projets", `${SITE}#projets`], [pf.certificates, "certifications", `${SITE}#certifications`], [2, "stages", `${SITE}#parcours`]
     ];
@@ -309,6 +343,7 @@ ${text(width / 2, 26.5, 15.5, label, "", `text-anchor="middle" font-weight="600"
 const [gh, pf] = await Promise.all([github(), portfolio()]);
 if (!gh.days.length || !pf.projects || !pf.certificates) throw new Error("Données incomplètes : images inchangées");
 const year = months(gh.days);
+await addRepositories(year);
 const max = Math.max(...year.flatMap((m) => [...m.counts.values()]), 1);
 const { tiles, ...sections } = blocks(gh, pf, year);
 
@@ -341,5 +376,6 @@ mkdirSync(OUT, { recursive: true });
 for (const old of readdirSync(OUT)) if (old.endsWith(".svg") && !(old.slice(0, -4) in files)) unlinkSync(join(OUT, old));
 for (const [name, content] of Object.entries(files)) writeFileSync(join(OUT, `${name}.svg`), content);
 writeFileSync(README, readme);
+writeFileSync(join(HERE, "..", "ACTIVITE.md"), activityPage(year));
 console.log(`${Object.keys(files).length} images. ${gh.total} contributions, ${gh.repos} dépôts, ${pf.projects} projets, ${pf.certificates} certifications.`);
 console.log(pf.tech.map((t) => `${t.name} ${t.projects.length}`).join(", "));
