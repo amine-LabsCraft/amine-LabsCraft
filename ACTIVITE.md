@@ -6,17 +6,17 @@
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="220" alt="décembre 2026"></p>
 
-**94 contributions** sur 10 jours. Meilleur jour : le 24, avec 42.
+**102 contributions** sur 10 jours. Meilleur jour : le 24, avec 50.
 
 | Dépôt | Commits |
 |---|---:|
 | [Gestion_Stage_JEE_](https://github.com/amine-LabsCraft/Gestion_Stage_JEE_) | 35 |
-| [telecom-fraud-detection](https://github.com/amine-LabsCraft/telecom-fraud-detection) | 17 |
+| [telecom-fraud-detection](https://github.com/amine-LabsCraft/telecom-fraud-detection) | 20 |
+| [amine-LabsCraft](https://github.com/amine-LabsCraft/amine-LabsCraft) | 6 |
 | [lotguard](https://github.com/amine-LabsCraft/lotguard) | 6 |
 | [Mon-Portfolio](https://github.com/amine-LabsCraft/Mon-Portfolio) | 6 |
 | [Microsoft_SSIS_Peplines](https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines) | 5 |
 | [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 4 |
-| [amine-LabsCraft](https://github.com/amine-LabsCraft/amine-LabsCraft) | 2 |
 | [PERFUME_VMAX](https://github.com/amine-LabsCraft/PERFUME_VMAX) | 2 |
 | [PingPong-GPT-CLAUDE](https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE) | 2 |
 
