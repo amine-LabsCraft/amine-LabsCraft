@@ -11,6 +11,8 @@ import { CARDS, card, projectUrl } from "./cards.mjs";
 
 const LOGIN = "amine-LabsCraft";
 const PORTFOLIO = `https://raw.githubusercontent.com/${LOGIN}/Mon-Portfolio/main/data`;
+// Adresse directe : passer par « assets/… » ajoute une redirection par image, bien plus lente.
+const IMAGES = `https://raw.githubusercontent.com/${LOGIN}/${LOGIN}/main/assets`;
 const SITE = "https://amine-aitali-5752.netlify.app/";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = join(HERE, "..", "assets");
@@ -269,10 +271,10 @@ const QUESTIONS = ["Que savez-vous construire ?", "Un exemple en temps réel ?",
 
 /* ---------- README : les blocs calculés, entre deux repères ---------- */
 
-const image = (name, alt, width, more = "") => `<img src="assets/${name}.svg" width="${width}"${more} alt="${esc(alt).replace(/"/g, "&quot;")}">`;
+const image = (name, alt, width, more = "") => `<img src="${IMAGES}/${name}.svg" width="${width}"${more} alt="${esc(alt).replace(/"/g, "&quot;")}">`;
 const link = (url, content) => `<a href="${url.replace(/&/g, "&amp;")}">${content}</a>`;
 const cardLink = (c) => link(projectUrl(c), image(`card-${c.motif}`, `${c.title} : ${c.lines.join(" ")} ${c.stack}.`, 420));
-const responsive = (name, alt) => `<picture><source media="(max-width: 600px)" srcset="assets/${name}-mobile.svg">${image(name, alt, "94%", ' align="middle"')}</picture>`;
+const responsive = (name, alt) => `<picture><source media="(max-width: 600px)" srcset="${IMAGES}/${name}-mobile.svg">${image(name, alt, "94%", ' align="middle"')}</picture>`;
 const fold = (summary, content) => `<details>\n<summary>${summary}</summary>\n<br>\n\n${content}\n\n</details>`;
 
 const GROUPS = [["data", "Data et cloud"], ["ai", "Intelligence artificielle", "IA"], ["software", "Applications"]];
