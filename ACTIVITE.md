@@ -8,19 +8,33 @@
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="220" alt="décembre 2026"></p>
 
-**104 contributions** sur 10 jours. Meilleur jour : le 24, avec 52.
+**138 contributions** sur 11 jours. Meilleur jour : le 24, avec 83.
 
 | Dépôt | Commits |
 |---|---:|
 | [Gestion_Stage_JEE_](https://github.com/amine-LabsCraft/Gestion_Stage_JEE_) | 35 |
 | [telecom-fraud-detection](https://github.com/amine-LabsCraft/telecom-fraud-detection) | 20 |
 | [amine-LabsCraft](https://github.com/amine-LabsCraft/amine-LabsCraft) | 8 |
-| [lotguard](https://github.com/amine-LabsCraft/lotguard) | 6 |
+| [lotguard](https://github.com/amine-LabsCraft/lotguard) | 7 |
+| [Microsoft_SSIS_Peplines](https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines) | 7 |
 | [Mon-Portfolio](https://github.com/amine-LabsCraft/Mon-Portfolio) | 6 |
-| [Microsoft_SSIS_Peplines](https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines) | 5 |
-| [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 4 |
-| [PERFUME_VMAX](https://github.com/amine-LabsCraft/PERFUME_VMAX) | 2 |
+| [PERFUME_VMAX](https://github.com/amine-LabsCraft/PERFUME_VMAX) | 6 |
+| [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 5 |
+| [MCP-RAG-Server](https://github.com/amine-LabsCraft/MCP-RAG-Server) | 3 |
+| [web_botola](https://github.com/amine-LabsCraft/web_botola) | 3 |
+| [Application-mobile-de-restauration](https://github.com/amine-LabsCraft/Application-mobile-de-restauration) | 2 |
+| [ClearEtNet](https://github.com/amine-LabsCraft/ClearEtNet) | 2 |
+| [customer-support-ai](https://github.com/amine-LabsCraft/customer-support-ai) | 2 |
+| [olist-ecommerce-data-audit](https://github.com/amine-LabsCraft/olist-ecommerce-data-audit) | 2 |
 | [PingPong-GPT-CLAUDE](https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE) | 2 |
+| [agentic-rag](https://github.com/amine-LabsCraft/agentic-rag) | 1 |
+| [AWS-Jenkins-Pipeline](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) | 1 |
+| [CNN_DETECTION_BRAIN_TUMOR_MRI](https://github.com/amine-LabsCraft/CNN_DETECTION_BRAIN_TUMOR_MRI) | 1 |
+| [health_analysis](https://github.com/amine-LabsCraft/health_analysis) | 1 |
+| [realtime-kafka-hdfs-pipeline](https://github.com/amine-LabsCraft/realtime-kafka-hdfs-pipeline) | 1 |
+| [spotify-data-pipeline](https://github.com/amine-LabsCraft/spotify-data-pipeline) | 1 |
+| [Streaming-CryptoPulse-ETL](https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL) | 1 |
+| [Uber_data_Engineering-Streaming](https://github.com/amine-LabsCraft/Uber_data_Engineering-Streaming) | 1 |
 
 ## [Novembre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-11.md)
 
@@ -39,12 +53,12 @@
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-10.svg" width="220" alt="octobre 2026"></p>
 
-**42 contributions** sur 6 jours. Meilleur jour : le 31, avec 14.
+**35 contributions** sur 6 jours. Meilleur jour : le 31, avec 14.
 
 | Dépôt | Commits |
 |---|---:|
 | [Mon-Portfolio](https://github.com/amine-LabsCraft/Mon-Portfolio) | 26 |
-| [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 12 |
+| [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 6 |
 | [spotify-data-pipeline](https://github.com/amine-LabsCraft/spotify-data-pipeline) | 1 |
 
 ## [Septembre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-09.md)
@@ -88,7 +102,7 @@
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-7.svg" width="220" alt="juillet 2026"></p>
 
-**29 contributions** sur 4 jours. Meilleur jour : le 31, avec 16.
+**28 contributions** sur 4 jours. Meilleur jour : le 31, avec 15.
 
 | Dépôt | Commits |
 |---|---:|
