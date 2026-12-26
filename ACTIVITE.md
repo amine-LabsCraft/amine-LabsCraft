@@ -8,7 +8,7 @@
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="220" alt="décembre 2026"></p>
 
-**138 contributions** sur 11 jours. Meilleur jour : le 24, avec 83.
+**140 contributions** sur 12 jours. Meilleur jour : le 24, avec 83.
 
 | Dépôt | Commits |
 |---|---:|
@@ -17,9 +17,9 @@
 | [amine-LabsCraft](https://github.com/amine-LabsCraft/amine-LabsCraft) | 8 |
 | [lotguard](https://github.com/amine-LabsCraft/lotguard) | 7 |
 | [Microsoft_SSIS_Peplines](https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines) | 7 |
+| [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 7 |
 | [Mon-Portfolio](https://github.com/amine-LabsCraft/Mon-Portfolio) | 6 |
 | [PERFUME_VMAX](https://github.com/amine-LabsCraft/PERFUME_VMAX) | 6 |
-| [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 5 |
 | [MCP-RAG-Server](https://github.com/amine-LabsCraft/MCP-RAG-Server) | 3 |
 | [web_botola](https://github.com/amine-LabsCraft/web_botola) | 3 |
 | [Application-mobile-de-restauration](https://github.com/amine-LabsCraft/Application-mobile-de-restauration) | 2 |
