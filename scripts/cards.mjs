@@ -295,7 +295,7 @@ export const CARDS = [
     c("data", "cryptopulse", "crypto", "CryptoPulse ETL", "Le flux de Binance réduit en bougies à la", "minute, puis restitué dans Power BI.", "WebSocket, MySQL, MongoDB, Power BI", "Streaming-CryptoPulse-ETL"),
     c("data", "walmart-lakehouse", "medallion", "Walmart Lakehouse", "Les changements de PostgreSQL passent par", "Bronze, Silver et Gold, testés par dbt.", "Databricks, Delta Lake, dbt, Airflow", "Walmart_Data_Engineering"),
     c("data", "lotguard", "lotguard", "LotGuard", "Un contrat YAML décide si un lot de commandes", "peut entrer dans l’entrepôt de données.", "Python, JSON Schema, pytest", "lotguard"),
-    c("data", "multimarket", "multimarket", "MultiMarket", "Trois canaux de vente simulés, des commandes", "contrôlées puis analysées dans MongoDB.", "Python, MongoDB, Power BI, DAX", "MultiSource_NoSQL"),
+    c("data", "multimarket", "multimarket", "MultiMarket", "Trois canaux de vente simulés, des commandes", "contrôlées puis analysées dans MongoDB.", "Python, MongoDB, Power BI, DAX", "MultiSource_NoSQL", true),
     c("data", "ssis-pipelines", "ssis", "SQL Server BI", "Sept packages SSIS alimentent un entrepôt,", "puis un cube OLAP interrogé en MDX.", "SSIS, SSAS, SQL Server, T-SQL", "Microsoft_SSIS_Peplines"),
     c("data", "olist-audit", "olist", "Olist E-commerce Audit", "Audit de 99 441 commandes brésiliennes pour", "améliorer la satisfaction des clients.", "Python, pandas, Matplotlib, Seaborn", "olist-ecommerce-data-audit"),
     c("data", "lakebase", "lakebase", "Databricks Lakebase", "Une base PostgreSQL pour les applications, dont", "le Lakehouse lit directement les données.", "Databricks, PostgreSQL, Unity Catalog"),
@@ -303,7 +303,7 @@ export const CARDS = [
     c("data", "synapse-lakehouse", "synapse", "Lakehouse Azure Synapse", "Les fichiers sont lus sur place, convertis en", "Parquet, puis chargés dans un pool dédié.", "Azure Synapse, Parquet, T-SQL"),
     c("data", "adf-pipeline", "adf", "Pipeline Azure Data Factory", "Un pipeline piloté par les métadonnées, qui", "parcourt et transforme les fichiers du lac.", "Azure Data Factory, ADLS Gen2"),
 
-    c("ai", "mcp-rag-server", "mcp", "MCP RAG Server", "Claude Desktop interroge une base SQLite et", "des documents internes, sans cloud.", "MCP, FAISS, SQLite, Pydantic", "MCP-RAG-Server"),
+    c("ai", "mcp-rag-server", "mcp", "MCP RAG Server", "Claude Desktop interroge une base SQLite et", "des documents internes, sans cloud.", "MCP, FAISS, SQLite, Pydantic", "MCP-RAG-Server", true),
     c("ai", "rag-agentic", "rag", "Agentic RAG", "On importe ses documents, puis on discute avec", "un modèle qui y cherche le contexte.", "React, FastAPI, Supabase, pgvector", "agentic-rag"),
     c("ai", "pingpong-ai", "pingpong", "Ping-pong Claude et ChatGPT", "Une IA écrit les consignes et vérifie, l’autre", "code, jusqu’à ce que le travail soit fini.", "Python, Claude Code, Codex CLI", "PingPong-GPT-CLAUDE"),
     c("ai", "powerbi-mcp", "powerbi", "Power BI et Claude", "Claude lit la structure des données, propose", "des KPI et écrit les mesures DAX.", "MCP, Power BI, DAX, Node.js"),

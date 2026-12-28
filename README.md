@@ -22,12 +22,14 @@
   <a href="https://github.com/amine-LabsCraft/AI-Data-Agent"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-agent.svg" width="420" alt="AI Data Agent : Une question en français part vers l’agent SQL ou ETL, sans écriture SQL autorisée. LangGraph, LangChain, PostgreSQL."></a>
   <a href="https://github.com/amine-LabsCraft/CNN_DETECTION_BRAIN_TUMOR_MRI"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-brain.svg" width="420" alt="BrainScan AI : Classe des IRM cérébrales et montre où le modèle regarde : 98,96 % sur 1 054 images. PyTorch, Grad-CAM, FastAPI, Docker."></a>
   <a href="https://github.com/amine-LabsCraft/Gestion_Stage_JEE_"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-stage.svg" width="420" alt="StageENSA : Suit chaque stage de l’école, avec un assistant qui répond à partir du règlement. Java, Spring Boot, React, MySQL."></a>
+  <a href="https://github.com/amine-LabsCraft/MultiSource_NoSQL"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-multimarket.svg" width="420" alt="MultiMarket : Trois canaux de vente simulés, des commandes contrôlées puis analysées dans MongoDB. Python, MongoDB, Power BI, DAX."></a>
+  <a href="https://github.com/amine-LabsCraft/MCP-RAG-Server"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-mcp.svg" width="420" alt="MCP RAG Server : Claude Desktop interroge une base SQLite et des documents internes, sans cloud. MCP, FAISS, SQLite, Pydantic."></a>
 </p>
 
 **Cliquez sur une ligne pour voir les autres projets.**
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-data-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-data.svg" width="94%" align="middle" alt="Data et cloud : 13 projets"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-data-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-data.svg" width="94%" align="middle" alt="Data et cloud : 12 projets"></picture></summary>
 <br>
 
 <p>
@@ -37,7 +39,6 @@
   <a href="https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-crypto.svg" width="420" alt="CryptoPulse ETL : Le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI. WebSocket, MySQL, MongoDB, Power BI."></a>
   <a href="https://github.com/amine-LabsCraft/Walmart_Data_Engineering"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-medallion.svg" width="420" alt="Walmart Lakehouse : Les changements de PostgreSQL passent par Bronze, Silver et Gold, testés par dbt. Databricks, Delta Lake, dbt, Airflow."></a>
   <a href="https://github.com/amine-LabsCraft/lotguard"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-lotguard.svg" width="420" alt="LotGuard : Un contrat YAML décide si un lot de commandes peut entrer dans l’entrepôt de données. Python, JSON Schema, pytest."></a>
-  <a href="https://github.com/amine-LabsCraft/MultiSource_NoSQL"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-multimarket.svg" width="420" alt="MultiMarket : Trois canaux de vente simulés, des commandes contrôlées puis analysées dans MongoDB. Python, MongoDB, Power BI, DAX."></a>
   <a href="https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-ssis.svg" width="420" alt="SQL Server BI : Sept packages SSIS alimentent un entrepôt, puis un cube OLAP interrogé en MDX. SSIS, SSAS, SQL Server, T-SQL."></a>
   <a href="https://github.com/amine-LabsCraft/olist-ecommerce-data-audit"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-olist.svg" width="420" alt="Olist E-commerce Audit : Audit de 99 441 commandes brésiliennes pour améliorer la satisfaction des clients. Python, pandas, Matplotlib, Seaborn."></a>
   <a href="https://amine-aitali-5752.netlify.app/project.html?id=lakebase"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-lakebase.svg" width="420" alt="Databricks Lakebase : Une base PostgreSQL pour les applications, dont le Lakehouse lit directement les données. Databricks, PostgreSQL, Unity Catalog."></a>
@@ -49,11 +50,10 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-ai-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-ai.svg" width="94%" align="middle" alt="Intelligence artificielle : 9 projets"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-ai-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-ai.svg" width="94%" align="middle" alt="Intelligence artificielle : 8 projets"></picture></summary>
 <br>
 
 <p>
-  <a href="https://github.com/amine-LabsCraft/MCP-RAG-Server"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-mcp.svg" width="420" alt="MCP RAG Server : Claude Desktop interroge une base SQLite et des documents internes, sans cloud. MCP, FAISS, SQLite, Pydantic."></a>
   <a href="https://github.com/amine-LabsCraft/agentic-rag"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-rag.svg" width="420" alt="Agentic RAG : On importe ses documents, puis on discute avec un modèle qui y cherche le contexte. React, FastAPI, Supabase, pgvector."></a>
   <a href="https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-pingpong.svg" width="420" alt="Ping-pong Claude et ChatGPT : Une IA écrit les consignes et vérifie, l’autre code, jusqu’à ce que le travail soit fini. Python, Claude Code, Codex CLI."></a>
   <a href="https://amine-aitali-5752.netlify.app/project.html?id=powerbi-mcp"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-powerbi.svg" width="420" alt="Power BI et Claude : Claude lit la structure des données, propose des KPI et écrit les mesures DAX. MCP, Power BI, DAX, Node.js."></a>
@@ -95,7 +95,7 @@
 <!-- chiffres : début -->
 
 <p>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-1.svg" width="136" alt="373 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-1.svg" width="136" alt="374 contributions"></a>
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-2.svg" width="136" alt="50 jours actifs"></a>
   <a href="https://github.com/amine-LabsCraft?tab=repositories"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-3.svg" width="136" alt="31 dépôts publics"></a>
   <a href="https://amine-aitali-5752.netlify.app/#projets"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-4.svg" width="136" alt="34 projets"></a>
@@ -121,7 +121,7 @@
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-09.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-9.svg" width="136" alt="septembre 2026 : 6 contributions"></a>
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-10.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-10.svg" width="136" alt="octobre 2026 : 35 contributions"></a>
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-11.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-11.svg" width="136" alt="novembre 2026 : 25 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="136" alt="décembre 2026 : 162 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="136" alt="décembre 2026 : 163 contributions"></a>
 </p>
 
 <!-- mois : fin -->
