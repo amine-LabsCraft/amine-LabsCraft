@@ -8,14 +8,14 @@
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="220" alt="décembre 2026"></p>
 
-**161 contributions** sur 14 jours. Meilleur jour : le 24, avec 83.
+**162 contributions** sur 14 jours. Meilleur jour : le 24, avec 83.
 
 | Dépôt | Commits |
 |---|---:|
 | [Gestion_Stage_JEE_](https://github.com/amine-LabsCraft/Gestion_Stage_JEE_) | 35 |
 | [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 23 |
 | [telecom-fraud-detection](https://github.com/amine-LabsCraft/telecom-fraud-detection) | 20 |
-| [amine-LabsCraft](https://github.com/amine-LabsCraft/amine-LabsCraft) | 8 |
+| [amine-LabsCraft](https://github.com/amine-LabsCraft/amine-LabsCraft) | 9 |
 | [lotguard](https://github.com/amine-LabsCraft/lotguard) | 7 |
 | [Microsoft_SSIS_Peplines](https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines) | 7 |
 | [Mon-Portfolio](https://github.com/amine-LabsCraft/Mon-Portfolio) | 6 |
