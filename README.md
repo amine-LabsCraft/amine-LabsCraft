@@ -27,7 +27,7 @@
 **Cliquez sur une ligne pour voir les autres projets.**
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-data-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-data.svg" width="94%" align="middle" alt="Data et cloud : 12 projets"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-data-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/group-data.svg" width="94%" align="middle" alt="Data et cloud : 13 projets"></picture></summary>
 <br>
 
 <p>
@@ -37,6 +37,7 @@
   <a href="https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-crypto.svg" width="420" alt="CryptoPulse ETL : Le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI. WebSocket, MySQL, MongoDB, Power BI."></a>
   <a href="https://github.com/amine-LabsCraft/Walmart_Data_Engineering"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-medallion.svg" width="420" alt="Walmart Lakehouse : Les changements de PostgreSQL passent par Bronze, Silver et Gold, testés par dbt. Databricks, Delta Lake, dbt, Airflow."></a>
   <a href="https://github.com/amine-LabsCraft/lotguard"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-lotguard.svg" width="420" alt="LotGuard : Un contrat YAML décide si un lot de commandes peut entrer dans l’entrepôt de données. Python, JSON Schema, pytest."></a>
+  <a href="https://github.com/amine-LabsCraft/MultiSource_NoSQL"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-multimarket.svg" width="420" alt="MultiMarket : Trois canaux de vente simulés, des commandes contrôlées puis analysées dans MongoDB. Python, MongoDB, Power BI, DAX."></a>
   <a href="https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-ssis.svg" width="420" alt="SQL Server BI : Sept packages SSIS alimentent un entrepôt, puis un cube OLAP interrogé en MDX. SSIS, SSAS, SQL Server, T-SQL."></a>
   <a href="https://github.com/amine-LabsCraft/olist-ecommerce-data-audit"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-olist.svg" width="420" alt="Olist E-commerce Audit : Audit de 99 441 commandes brésiliennes pour améliorer la satisfaction des clients. Python, pandas, Matplotlib, Seaborn."></a>
   <a href="https://amine-aitali-5752.netlify.app/project.html?id=lakebase"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/card-lakebase.svg" width="420" alt="Databricks Lakebase : Une base PostgreSQL pour les applications, dont le Lakehouse lit directement les données. Databricks, PostgreSQL, Unity Catalog."></a>
@@ -94,10 +95,10 @@
 <!-- chiffres : début -->
 
 <p>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-1.svg" width="136" alt="361 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-2.svg" width="136" alt="49 jours actifs"></a>
-  <a href="https://github.com/amine-LabsCraft?tab=repositories"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-3.svg" width="136" alt="30 dépôts publics"></a>
-  <a href="https://amine-aitali-5752.netlify.app/#projets"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-4.svg" width="136" alt="33 projets"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-1.svg" width="136" alt="372 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-2.svg" width="136" alt="50 jours actifs"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=repositories"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-3.svg" width="136" alt="31 dépôts publics"></a>
+  <a href="https://amine-aitali-5752.netlify.app/#projets"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-4.svg" width="136" alt="34 projets"></a>
   <a href="https://amine-aitali-5752.netlify.app/#certifications"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-5.svg" width="136" alt="44 certifications"></a>
   <a href="https://amine-aitali-5752.netlify.app/#parcours"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-6.svg" width="136" alt="2 stages"></a>
 </p>
@@ -120,7 +121,7 @@
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-09.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-9.svg" width="136" alt="septembre 2026 : 6 contributions"></a>
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-10.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-10.svg" width="136" alt="octobre 2026 : 35 contributions"></a>
   <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-11.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-11.svg" width="136" alt="novembre 2026 : 25 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="136" alt="décembre 2026 : 150 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="136" alt="décembre 2026 : 161 contributions"></a>
 </p>
 
 <!-- mois : fin -->
@@ -130,7 +131,7 @@
 <!-- technologies : début -->
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-python-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-python.svg" width="94%" align="middle" alt="Python : 18 projets"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-python-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-python.svg" width="94%" align="middle" alt="Python : 19 projets"></picture></summary>
 <br>
 
 - [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent
@@ -151,6 +152,7 @@
 - [MediSchool](https://github.com/amine-LabsCraft/Medischool) : L’infirmerie scolaire numérisée : dossiers, consultations, vaccins et ordonnances
 - [MediSchool Desktop](https://github.com/amine-LabsCraft/Medischool_app) : Aide les étudiants en médecine à organiser leurs cours, leurs quiz et leurs ressources
 - [Botola Pro](https://github.com/amine-LabsCraft/web_botola) : Gère le championnat marocain : équipes, transferts, matchs simulés et classement
+- [MultiMarket](https://github.com/amine-LabsCraft/MultiSource_NoSQL) : Trois canaux de vente simulés, des commandes contrôlées puis analysées dans MongoDB
 
 </details>
 
@@ -228,6 +230,17 @@
 </details>
 
 <details>
+<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-power-bi-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-power-bi.svg" width="94%" align="middle" alt="Power BI : 4 projets"></picture></summary>
+<br>
+
+- [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
+- [CryptoPulse ETL](https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL) : Le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI
+- [Power BI et Claude](https://amine-aitali-5752.netlify.app/project.html?id=powerbi-mcp) : Claude lit la structure des données, propose des KPI et écrit les mesures DAX
+- [MultiMarket](https://github.com/amine-LabsCraft/MultiSource_NoSQL) : Trois canaux de vente simulés, des commandes contrôlées puis analysées dans MongoDB
+
+</details>
+
+<details>
 <summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-langchain-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-langchain.svg" width="94%" align="middle" alt="LangChain : 3 projets"></picture></summary>
 <br>
 
@@ -264,16 +277,6 @@
 - [SunOps](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) : Jenkins compare deux versions du pipeline et bloque le déploiement si les chiffres dérivent
 - [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
 - [Walmart Lakehouse](https://github.com/amine-LabsCraft/Walmart_Data_Engineering) : Les changements de PostgreSQL passent par Bronze, Silver et Gold, testés par dbt
-
-</details>
-
-<details>
-<summary><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-power-bi-mobile.svg"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tech-power-bi.svg" width="94%" align="middle" alt="Power BI : 3 projets"></picture></summary>
-<br>
-
-- [Walmart Streaming Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) : Des ventes simulées en continu, rangées chaque heure en étoile et contrôlées par 151 tests
-- [CryptoPulse ETL](https://github.com/amine-LabsCraft/Streaming-CryptoPulse-ETL) : Le flux de Binance réduit en bougies à la minute, puis restitué dans Power BI
-- [Power BI et Claude](https://amine-aitali-5752.netlify.app/project.html?id=powerbi-mcp) : Claude lit la structure des données, propose des KPI et écrit les mesures DAX
 
 </details>
 

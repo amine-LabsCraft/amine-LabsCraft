@@ -80,12 +80,14 @@ async function portfolio() {
     const context = vm.createContext({ window: {} });
     for (const file of ["projects", "certificates"])
         vm.runInContext(await (await get(`${PORTFOLIO}/${file}.js`)).text(), context, { timeout: 2000 });
-    const { PORTFOLIO_PROJECTS: projects, PORTFOLIO_CERTIFICATES: certificates } = context.window;
+    const { PORTFOLIO_PROJECTS: listed, PORTFOLIO_CERTIFICATES: certificates } = context.window;
+    // Un projet qui a sa carte mais n'est pas encore dans le portfolio compte aussi, avec les technologies de sa carte.
+    const same = (a, b) => a.id === b.id || (a.repo && a.repo.toLowerCase() === b.repo?.toLowerCase());
+    const projects = [...listed, ...CARDS.filter((c) => !listed.some((p) => same(p, c))).map((c) => ({ ...c, stack: c.stack.split(", ") }))];
     // AI-Trader est l'étude d'un projet tiers (HKUDS) : il ne compte pas dans les technologies.
     const own = projects.filter((p) => p.id !== "ai-trader");
-    if (!own.some((p) => p.repo === "lotguard")) own.push({ id: "lotguard", repo: "lotguard", title: "LotGuard", stack: ["Python"] });
     const describe = (p) => {
-        const known = CARDS.find((c) => c.id === p.id);
+        const known = CARDS.find((c) => same(p, c));
         return { title: known?.title ?? p.title.fr ?? p.title, url: projectUrl(known ?? p), summary: known && known.lines.join(" ").replace(/\.$/, "") };
     };
     const tech = Object.entries({

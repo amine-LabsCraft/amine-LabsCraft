@@ -100,6 +100,16 @@ ${flow("M128 48H188", "blue", 1.4)}<rect x="200" y="16" width="30" height="64" r
 ${flow("M242 40C276 40 276 26 318 26", "green", 1.4)}${flow("M242 56C276 56 276 70 318 70", "alert", 2.8)}
 ${dot(346, 26, 14, "g")}<path d="M340 26l4.5 4.5 8-9" class="mark"/>${dot(346, 70, 14, "a")}<path d="M341 65l10 10m0-10l-10 10" class="mark"/>`;
     },
+    // Trois canaux de vente, un collecteur, une base de documents.
+    multimarket() {
+        const lanes = ["M84 18C130 18 136 48 178 48", "M84 48H178", "M84 78C130 78 136 48 178 48"];
+        return `${lanes.map((d) => line(d)).join("")}${line("M214 48H272")}
+<g fill="none" stroke="var(--blue)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="50" y="8" width="28" height="20" rx="4"/><path d="M50 14.5H78"/><rect x="57" y="37" width="14" height="22" rx="3.5"/><path d="M62 54.5H66"/><path d="M53 79V90H75V79M50 77L54 68H74L78 77A4.7 4.7 0 0 1 68.7 77A4.7 4.7 0 0 1 59.3 77A4.7 4.7 0 0 1 50 77Z"/></g>
+${lanes.map((d, i) => flow(d, "blue", 1.2 + i * 0.35)).join("")}${flow("M214 48H272", "green", 1.1)}
+<circle cx="196" cy="48" r="18" class="b"/><path class="mark" d="M188 48.5L194 54.5L205 42.5"/>
+${[0, 1, 2].map((i) => `<g class="say" style="animation-delay:${i * 0.8}s"><rect x="${284 + i * 9}" y="${12 + i * 9}" width="72" height="54" rx="7" fill="var(--bg)" stroke="var(--${i === 2 ? "green" : "faint"})" stroke-width="2"/></g>`).join("")}
+<g class="say" style="animation-delay:1.6s" fill="none" stroke-width="3" stroke-linecap="round"><path d="M313 43H333M313 57H323" stroke="var(--blue)"/><path d="M341 43H361M331 57H355" stroke="var(--faint)"/><path d="M313 71H341" stroke="var(--green)"/></g>`;
+    },
     // Des tables, une chaîne, un cube.
     ssis() {
         const table = (x) => box(x, 20, 58, 56, "blue") + `<rect x="${x}" y="20" width="58" height="15" rx="6" class="b"/>${line(`M${x} 49H${x + 58}M${x} 62H${x + 58}M${x + 26} 35V76`)}`;
@@ -285,6 +295,7 @@ export const CARDS = [
     c("data", "cryptopulse", "crypto", "CryptoPulse ETL", "Le flux de Binance réduit en bougies à la", "minute, puis restitué dans Power BI.", "WebSocket, MySQL, MongoDB, Power BI", "Streaming-CryptoPulse-ETL"),
     c("data", "walmart-lakehouse", "medallion", "Walmart Lakehouse", "Les changements de PostgreSQL passent par", "Bronze, Silver et Gold, testés par dbt.", "Databricks, Delta Lake, dbt, Airflow", "Walmart_Data_Engineering"),
     c("data", "lotguard", "lotguard", "LotGuard", "Un contrat YAML décide si un lot de commandes", "peut entrer dans l’entrepôt de données.", "Python, JSON Schema, pytest", "lotguard"),
+    c("data", "multimarket", "multimarket", "MultiMarket", "Trois canaux de vente simulés, des commandes", "contrôlées puis analysées dans MongoDB.", "Python, MongoDB, Power BI, DAX", "MultiSource_NoSQL"),
     c("data", "ssis-pipelines", "ssis", "SQL Server BI", "Sept packages SSIS alimentent un entrepôt,", "puis un cube OLAP interrogé en MDX.", "SSIS, SSAS, SQL Server, T-SQL", "Microsoft_SSIS_Peplines"),
     c("data", "olist-audit", "olist", "Olist E-commerce Audit", "Audit de 99 441 commandes brésiliennes pour", "améliorer la satisfaction des clients.", "Python, pandas, Matplotlib, Seaborn", "olist-ecommerce-data-audit"),
     c("data", "lakebase", "lakebase", "Databricks Lakebase", "Une base PostgreSQL pour les applications, dont", "le Lakehouse lit directement les données.", "Databricks, PostgreSQL, Unity Catalog"),
