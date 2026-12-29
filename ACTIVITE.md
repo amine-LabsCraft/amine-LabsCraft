@@ -8,18 +8,19 @@
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="220" alt="décembre 2026"></p>
 
-**163 contributions** sur 14 jours. Meilleur jour : le 24, avec 83.
+**181 contributions** sur 16 jours. Meilleur jour : le 24, avec 83.
 
 | Dépôt | Commits |
 |---|---:|
-| [Gestion_Stage_JEE_](https://github.com/amine-LabsCraft/Gestion_Stage_JEE_) | 35 |
+| [Gestion_Stage_JEE_](https://github.com/amine-LabsCraft/Gestion_Stage_JEE_) | 37 |
 | [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 23 |
 | [telecom-fraud-detection](https://github.com/amine-LabsCraft/telecom-fraud-detection) | 20 |
-| [amine-LabsCraft](https://github.com/amine-LabsCraft/amine-LabsCraft) | 9 |
+| [Mon-Portfolio](https://github.com/amine-LabsCraft/Mon-Portfolio) | 15 |
+| [amine-LabsCraft](https://github.com/amine-LabsCraft/amine-LabsCraft) | 10 |
 | [lotguard](https://github.com/amine-LabsCraft/lotguard) | 7 |
 | [Microsoft_SSIS_Peplines](https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines) | 7 |
-| [Mon-Portfolio](https://github.com/amine-LabsCraft/Mon-Portfolio) | 6 |
 | [PERFUME_VMAX](https://github.com/amine-LabsCraft/PERFUME_VMAX) | 6 |
+| [Flash_voiture_](https://github.com/amine-LabsCraft/Flash_voiture_) | 5 |
 | [MultiSource_NoSQL](https://github.com/amine-LabsCraft/MultiSource_NoSQL) | 5 |
 | [MCP-RAG-Server](https://github.com/amine-LabsCraft/MCP-RAG-Server) | 3 |
 | [web_botola](https://github.com/amine-LabsCraft/web_botola) | 3 |
