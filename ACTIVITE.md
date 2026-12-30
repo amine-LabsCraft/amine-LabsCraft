@@ -8,27 +8,28 @@
 
 <p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="220" alt="décembre 2026"></p>
 
-**181 contributions** sur 16 jours. Meilleur jour : le 24, avec 83.
+**196 contributions** sur 17 jours. Meilleur jour : le 24, avec 83.
 
 | Dépôt | Commits |
 |---|---:|
-| [Gestion_Stage_JEE_](https://github.com/amine-LabsCraft/Gestion_Stage_JEE_) | 37 |
-| [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 23 |
+| [Gestion_Stage_JEE_](https://github.com/amine-LabsCraft/Gestion_Stage_JEE_) | 41 |
+| [Walmart_streaming_Flow](https://github.com/amine-LabsCraft/Walmart_streaming_Flow) | 24 |
 | [telecom-fraud-detection](https://github.com/amine-LabsCraft/telecom-fraud-detection) | 20 |
 | [Mon-Portfolio](https://github.com/amine-LabsCraft/Mon-Portfolio) | 15 |
 | [amine-LabsCraft](https://github.com/amine-LabsCraft/amine-LabsCraft) | 10 |
-| [lotguard](https://github.com/amine-LabsCraft/lotguard) | 7 |
+| [lotguard](https://github.com/amine-LabsCraft/lotguard) | 8 |
 | [Microsoft_SSIS_Peplines](https://github.com/amine-LabsCraft/Microsoft_SSIS_Peplines) | 7 |
+| [MultiSource_NoSQL](https://github.com/amine-LabsCraft/MultiSource_NoSQL) | 7 |
+| [Flash_voiture_](https://github.com/amine-LabsCraft/Flash_voiture_) | 6 |
 | [PERFUME_VMAX](https://github.com/amine-LabsCraft/PERFUME_VMAX) | 6 |
-| [Flash_voiture_](https://github.com/amine-LabsCraft/Flash_voiture_) | 5 |
-| [MultiSource_NoSQL](https://github.com/amine-LabsCraft/MultiSource_NoSQL) | 5 |
-| [MCP-RAG-Server](https://github.com/amine-LabsCraft/MCP-RAG-Server) | 3 |
+| [MCP-RAG-Server](https://github.com/amine-LabsCraft/MCP-RAG-Server) | 5 |
+| [Application-mobile-de-restauration](https://github.com/amine-LabsCraft/Application-mobile-de-restauration) | 3 |
+| [PingPong-GPT-CLAUDE](https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE) | 3 |
 | [web_botola](https://github.com/amine-LabsCraft/web_botola) | 3 |
-| [Application-mobile-de-restauration](https://github.com/amine-LabsCraft/Application-mobile-de-restauration) | 2 |
+| [AI-Data-Agent](https://github.com/amine-LabsCraft/AI-Data-Agent) | 2 |
 | [ClearEtNet](https://github.com/amine-LabsCraft/ClearEtNet) | 2 |
 | [customer-support-ai](https://github.com/amine-LabsCraft/customer-support-ai) | 2 |
 | [olist-ecommerce-data-audit](https://github.com/amine-LabsCraft/olist-ecommerce-data-audit) | 2 |
-| [PingPong-GPT-CLAUDE](https://github.com/amine-LabsCraft/PingPong-GPT-CLAUDE) | 2 |
 | [agentic-rag](https://github.com/amine-LabsCraft/agentic-rag) | 1 |
 | [AWS-Jenkins-Pipeline](https://github.com/amine-LabsCraft/AWS-Jenkins-Pipeline) | 1 |
 | [CNN_DETECTION_BRAIN_TUMOR_MRI](https://github.com/amine-LabsCraft/CNN_DETECTION_BRAIN_TUMOR_MRI) | 1 |
