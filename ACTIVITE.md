@@ -4,9 +4,20 @@
 
 [Retour au profil](https://github.com/amine-LabsCraft)
 
+## [Janvier 2027](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2027-01.md)
+
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="220" alt="janvier 2027"></p>
+
+**6 contributions** sur 1 jour. Meilleur jour : le 1, avec 6.
+
+| Dépôt | Commits |
+|---|---:|
+| [telecom-churn-workbench](https://github.com/amine-LabsCraft/telecom-churn-workbench) | 4 |
+| [telecom-fraud-detection](https://github.com/amine-LabsCraft/telecom-fraud-detection) | 1 |
+
 ## [Décembre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="220" alt="décembre 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-11.svg" width="220" alt="décembre 2026"></p>
 
 **207 contributions** sur 18 jours. Meilleur jour : le 24, avec 83.
 
@@ -41,7 +52,7 @@
 
 ## [Novembre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-11.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-11.svg" width="220" alt="novembre 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-10.svg" width="220" alt="novembre 2026"></p>
 
 **25 contributions** sur 6 jours. Meilleur jour : le 16, avec 11.
 
@@ -54,7 +65,7 @@
 
 ## [Octobre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-10.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-10.svg" width="220" alt="octobre 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-9.svg" width="220" alt="octobre 2026"></p>
 
 **35 contributions** sur 6 jours. Meilleur jour : le 31, avec 14.
 
@@ -66,7 +77,7 @@
 
 ## [Septembre 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-09.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-9.svg" width="220" alt="septembre 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-8.svg" width="220" alt="septembre 2026"></p>
 
 **6 contributions** sur 3 jours. Meilleur jour : le 5, avec 4.
 
@@ -79,7 +90,7 @@
 
 ## [Août 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-08.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-8.svg" width="220" alt="août 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-7.svg" width="220" alt="août 2026"></p>
 
 **68 contributions** sur 9 jours. Meilleur jour : le 28, avec 27.
 
@@ -103,7 +114,7 @@
 
 ## [Juillet 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-07.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-7.svg" width="220" alt="juillet 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-6.svg" width="220" alt="juillet 2026"></p>
 
 **28 contributions** sur 4 jours. Meilleur jour : le 31, avec 15.
 
@@ -117,7 +128,7 @@
 
 ## [Juin 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-06.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-6.svg" width="220" alt="juin 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-5.svg" width="220" alt="juin 2026"></p>
 
 **18 contributions** sur 3 jours. Meilleur jour : le 16, avec 10.
 
@@ -131,13 +142,13 @@
 
 ## [Mai 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-05.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-5.svg" width="220" alt="mai 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-4.svg" width="220" alt="mai 2026"></p>
 
 Aucune contribution publique ce mois-ci.
 
 ## [Avril 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-04.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-4.svg" width="220" alt="avril 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-3.svg" width="220" alt="avril 2026"></p>
 
 **7 contributions** sur 2 jours. Meilleur jour : le 4, avec 4.
 
@@ -148,7 +159,7 @@ Aucune contribution publique ce mois-ci.
 
 ## [Mars 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-03.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-3.svg" width="220" alt="mars 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-2.svg" width="220" alt="mars 2026"></p>
 
 **24 contributions** sur 3 jours. Meilleur jour : le 4, avec 18.
 
@@ -163,12 +174,6 @@ Aucune contribution publique ce mois-ci.
 
 ## [Février 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-02.md)
 
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-2.svg" width="220" alt="février 2026"></p>
-
-Aucune contribution publique ce mois-ci.
-
-## [Janvier 2026](https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-01.md)
-
-<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-1.svg" width="220" alt="janvier 2026"></p>
+<p><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-1.svg" width="220" alt="février 2026"></p>
 
 Aucune contribution publique ce mois-ci.

@@ -95,9 +95,9 @@
 <!-- chiffres : début -->
 
 <p>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-1.svg" width="136" alt="418 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-2.svg" width="136" alt="54 jours actifs"></a>
-  <a href="https://github.com/amine-LabsCraft?tab=repositories"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-3.svg" width="136" alt="32 dépôts publics"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-1.svg" width="136" alt="424 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/ACTIVITE.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-2.svg" width="136" alt="55 jours actifs"></a>
+  <a href="https://github.com/amine-LabsCraft?tab=repositories"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-3.svg" width="136" alt="33 dépôts publics"></a>
   <a href="https://amine-aitali-5752.netlify.app/#projets"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-4.svg" width="136" alt="34 projets"></a>
   <a href="https://amine-aitali-5752.netlify.app/#certifications"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-5.svg" width="136" alt="44 certifications"></a>
   <a href="https://amine-aitali-5752.netlify.app/#parcours"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/tile-6.svg" width="136" alt="2 stages"></a>
@@ -110,18 +110,18 @@
 <!-- mois : début -->
 
 <p>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-01.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-1.svg" width="136" alt="janvier 2026 : 0 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-02.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-2.svg" width="136" alt="février 2026 : 0 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-03.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-3.svg" width="136" alt="mars 2026 : 24 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-04.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-4.svg" width="136" alt="avril 2026 : 7 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-05.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-5.svg" width="136" alt="mai 2026 : 0 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-06.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-6.svg" width="136" alt="juin 2026 : 18 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-07.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-7.svg" width="136" alt="juillet 2026 : 28 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-08.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-8.svg" width="136" alt="août 2026 : 68 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-09.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-9.svg" width="136" alt="septembre 2026 : 6 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-10.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-10.svg" width="136" alt="octobre 2026 : 35 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-11.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-11.svg" width="136" alt="novembre 2026 : 25 contributions"></a>
-  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="136" alt="décembre 2026 : 207 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-02.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-1.svg" width="136" alt="février 2026 : 0 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-03.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-2.svg" width="136" alt="mars 2026 : 24 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-04.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-3.svg" width="136" alt="avril 2026 : 7 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-05.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-4.svg" width="136" alt="mai 2026 : 0 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-06.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-5.svg" width="136" alt="juin 2026 : 18 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-07.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-6.svg" width="136" alt="juillet 2026 : 28 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-08.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-7.svg" width="136" alt="août 2026 : 68 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-09.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-8.svg" width="136" alt="septembre 2026 : 6 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-10.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-9.svg" width="136" alt="octobre 2026 : 35 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-11.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-10.svg" width="136" alt="novembre 2026 : 25 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2026-12.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-11.svg" width="136" alt="décembre 2026 : 207 contributions"></a>
+  <a href="https://github.com/amine-LabsCraft/amine-LabsCraft/blob/main/activite/2027-01.md"><img src="https://raw.githubusercontent.com/amine-LabsCraft/amine-LabsCraft/main/assets/month-12.svg" width="136" alt="janvier 2027 : 6 contributions"></a>
 </p>
 
 <!-- mois : fin -->
